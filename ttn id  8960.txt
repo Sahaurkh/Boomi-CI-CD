@@ -1,0 +1,70 @@
+ttn id : 8960
+email: saharukh.khan@tothenew.com
+ttn gmail password: SAHArukh@123
+
+To The New Home Page newersworld: https://newersworld.tothenew.com/#/home
+
+srk UAN NUMBER:102297947673
+UANPassword: Password@1234
+
+NSR PIN: 740988
+
+TTN Boomi Password: Password@123
+TTN Boomi username: Saharukh.khan@tothenew.com
+
+
+Docker:Saha0 username continue with ttn mail
+
+MYSQL ROOT Strong Password: SAHArukh@123
+username: Saharukh
+Host: localhost
+Role: DB Admin
+Authentication: MySQL
+Password: SAHArukh@123
+Window server name : MySQL80
+
+
+Jconnector Detals: location: C:\Users\Saharukh Khan\Downloads\mysql-connector-j-9.6.0
+
+atom-382df981-e672-4fe3-9d76-9e3686596b75
+
+API Gateway Link: https://www.youtube.com/watch?v=EXAnI4C_BvM
+
+
+
+Below are the APIM overview: 
+
+APIM: https://www.youtube.com/watch?v=7u2y4q7P9Qs
+APIM(Proxy, Api service): https://www.youtube.com/watch?v=eA7AtR5b3lo
+
+
+MySQL Workbench cred : same as above.
+
+Docker Deskboard: 1. For first we need to active docker deskboard.
+2. After docker is active in your system, you need to active your redis.
+3: List running container: docker ps
+4: List all containers (running + stopped): docker ps -a
+5: Run/start your container command: docker start redis... Note: here my container name redis that's why i used redis name.
+6: how to enter inside the container :docker exec -it redis redis-cli
+7: how to check redis data inside the keys: KEYS *
+8: how to check continer data: HGETALL BoomiCache(enter your cache name what you have build)
+9: If you want to check only cache value then use this command: HVALS BoomiCache(here my cache name is BoomiCache)
+
+
+Postman collection : OLD redis connector testing:
+url: http://192.168.74.169:9090/ws/simple/getData/ws/simple/getData// http://127.0.0.1:9090/ws/simple/getData based on ip you can enter real ip 
+1: how to check your IP command this: (Get-NetIPAddress -AddressFamily IPv4 | Where-Object {$_.InterfaceAlias -notlike "*Loopback*"}).IPAddress most commonly url is http://localhost:9090/ws/simple/getData should be like this
+
+
+ngrook: token: 3BNYvQTnTA4iQ9jWOQbqCJ3ocwL_69AbUHqkMVpu8K8fA7mJS
+
+
+Rabbit MQ: http://localhost:15672
+username/password: guest
+http://localhost:15672/#/queues
+
+
+App Password: Mail connector : uegf xrte wcba ihfq
+
+
+
